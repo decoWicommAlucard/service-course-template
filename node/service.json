@@ -6,9 +6,13 @@
   "maxReplicas": 10,
   "workers": 4,
   "routes": {
-    "analytics": {
-      "path": "/_v/app/analytics/realTime",
+    "pingOms": {
+      "path": "/_v/oms/ping",
       "public": true
+    },
+    "getOrder": {
+      "path": "/_v/oms/order/:orderId",
+      "public": false
     }
   }
 }
